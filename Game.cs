@@ -56,11 +56,22 @@ namespace MohawkGame2D
 
                 if (holes[i].rat != null)
                 {
-                    holes[i].rat.DrawRat(holes[i].x, holes[i].y);
+                    //holes[i].rat.DrawRat(holes[i].x, holes[i].y);
                 }
+            }
+            {
+                // draw cat paw
+                Draw.FillColor = Color.Gray;
+                Draw.Ellipse(Input.GetMouseX(), Input.GetMouseY(), 100, 75);
+                Draw.Ellipse(Input.GetMouseX() + 10 , Input.GetMouseY() - 40, 30, 25);
+                Draw.Ellipse(Input.GetMouseX() + 35, Input.GetMouseY() - 25, 30, 25);
+                Draw.Ellipse(Input.GetMouseX() - 20, Input.GetMouseY() - 35, 30, 25);
+                Draw.Ellipse(Input.GetMouseX() - 40, Input.GetMouseY() - 25, 30, 25);
             }
 
         }
     }
 
 }
+
+         
